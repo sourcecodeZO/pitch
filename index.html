@@ -485,6 +485,30 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
 #d6 blockquote { border-left: 5px solid var(--romarin); padding-left: 22px; max-width: 820px; }
 #d6 blockquote p { font-size: 22px; color: var(--texte); max-width: none; }
 #d6 blockquote footer { font-size: 18px; color: var(--second); margin-top: 8px; }
+
+/* Version 7 */
+#d4 .prix span { max-width: 30em; font-size: 19px; line-height: 1.4; }
+#d4 .prix { font-size: 38px; }
+#d6 .corps p.e { font-size: 22px; }
+#d6 .chiffre { font-size: 132px; }
+#d6 blockquote p { font-size: 21px; }
+#d7 .corps p.petit { font-size: 18px; }
+#d8 .souvenir { width: 380px; }
+#d8 .souvenir p { margin-top: 34px; font-size: 18px; }
+#d8 .corps { gap: 16px; }
+#d8 .corps p { font-size: 21px; }
+#d12 .pied p:first-child { white-space: normal; }
+#d12 .pied { align-items: flex-start; }
+
+#d4 h2 { font-size: 46px; }
+#d4 .corps p { font-size: 21px; }
+#d4 .corps { gap: 13px; }
+#d5 .chiffre { font-size: 118px; }
+#d5 .corps { gap: 16px; }
+#d5 .corps .grand { font-size: 27px; max-width: 30em; }
+#d5 .corps p:last-child { font-size: 22px; }
+#d8 h2 { font-size: 46px; }
+#d12 .pied p:first-child { max-width: 30em !important; }
 </style>
 </head>
 <body>
@@ -527,7 +551,7 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
     <div class="tete"><img src="img/logo-light.svg" alt="ZELO"><span>ZELO gère les stocks des restaurants, en deux produits.</span></div>
     <div class="moitie">
       <h2 class="e">ZELO Cuisine</h2>
-      <p class="lien2 e" style="--i:1">La preuve d'aujourd'hui.</p>
+      <p class="lien2 e" style="--i:1">À l'épreuve dès le 8 décembre.</p>
       <ul>
         <li style="--j:0"><span>Le stock de la cuisine, tenu depuis un téléphone</span></li>
         <li style="--j:1"><span>Toute la brigade, sans limite d'utilisateurs</span></li>
@@ -568,11 +592,11 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
     <div class="deux">
       <div class="corps">
         <h2 class="e">Le stock se tient au poste.</h2>
-        <p class="e" style="--i:1"><strong>Deux touches.</strong> Chaque cuisinier corrige le stock au moment où il sort le produit de la réserve.</p>
+        <p class="e" style="--i:1"><strong>Deux touches.</strong> Chaque cuisinier corrige le stock au moment où il sort le produit.</p>
         <p class="e" style="--i:1"><strong>Un écran, pas forcément un téléphone.</strong> Celui de chacun, ou un support de saisie fixé à chaque poste : on saisit là où l'on prend le produit, au plus près du cuisinier.</p>
         <p class="e" style="--i:2"><strong>Une alerte.</strong> Sous le seuil, le produit passe au rouge et un e&#8209;mail part.</p>
         <p class="e" style="--i:3"><strong>Sans réseau.</strong> ZELO Cuisine fonctionne aussi en chambre froide.</p>
-        <div class="prix e" style="--i:4">22 € par mois<span>pour l'établissement, toute la brigade comprise.</span></div>
+        <div class="prix e" style="--i:4">22 € par mois<span>pour l'établissement, toute la brigade comprise. C'est une heure de travail d'un second de cuisine : il suffit que ZELO Cuisine en rende une par mois.</span></div>
       </div>
       <div class="e" style="--i:2">
         <div class="hero-app" id="heroApp" aria-hidden="true">
@@ -669,7 +693,7 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
         <div class="reperes e" style="--i:6;width:1066px;margin-top:10px"><span><b>8 décembre</b>Le Grand Bain, Vichy</span><span style="text-align:right"><b>21 janvier</b>Sirha Lyon</span></div>
       </div>
       <p class="grand e" style="--i:7">En attendant sa réouverture, Maison Decoret ouvre à Vichy un restaurant éphémère : Le Grand Bain. À partir du 8 décembre, ZELO Cuisine nous y accompagne chaque jour.</p>
-      <p class="e" style="--i:8">Avant ZELO, à Maison Decoret : une heure d'inventaire par personne et par semaine. Au Grand Bain, je chronomètre le même inventaire avec ZELO, pendant 44 jours :<br><strong>le résultat sera sur scène.</strong></p>
+      <p class="e" style="--i:8">Avant ZELO, à Maison Decoret : une heure d'inventaire par personne et par semaine. Au Grand Bain, pendant 44 jours, chaque semaine se termine par un comptage de contrôle. J'en relève deux chiffres, le temps passé et l'écart avec ZELO :<br><strong>le résultat sera sur scène.</strong></p>
     </div>
   </section>
 
@@ -679,9 +703,10 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
     <div class="corps">
       <div class="chiffre e">2&nbsp;498<small>références</small></div>
       <p class="grand e" style="--i:1">La cave de Maison Decoret, à elle seule : près de 5&nbsp;600 bouteilles.</p>
-      <blockquote class="e" style="--i:2">
+      <p class="e" style="--i:2">Entre deux inventaires, la carte des vins propose des bouteilles qui ne sont plus là.</p>
+      <blockquote class="e" style="--i:3">
         <p>« L'inventaire de notre cave, c'est <strong>une semaine de travail à plusieurs.</strong> Samuel, qui connaît nos services de l'intérieur, a construit dans notre maison l'outil que nous attendions. Son outil part de nos gestes, pas d'un bureau. Nous rouvrirons avec. »</p>
-        <footer><strong>Alexis Decoret</strong>, Un des Meilleurs Ouvriers de France de la 28<sup>e</sup> session (2026)</footer>
+        <footer><strong>Alexis Decoret</strong>, Un des Meilleurs Ouvriers de France, classe cuisine, 28<sup>e</sup> session (2026)</footer>
       </blockquote>
     </div>
   </section>
@@ -694,7 +719,7 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
         <p class="e" style="--i:1"><strong>La puce.</strong> Collée sur chaque bouteille, imperméable, à partir de 0,20 €.</p>
         <p class="e" style="--i:2"><strong>La borne.</strong> On y passe la bouteille en sortant de la cave. Ni compte, ni mot de passe : le stock est juste.</p>
         <p class="e" style="--i:3"><strong>La carte.</strong> À la fin du service, la carte des vins se réédite seule, dans la mise en page de la carte que la maison remet à ses clients, sans les bouteilles vendues.</p>
-        <p class="petit e" style="--i:4"><strong>Et aussi :</strong> les prix du marché relevés, les pertes contrôlées, les indicateurs commerciaux suivis, le vin au verre compté par QR code.</p>
+        <p class="petit e" style="--i:4"><strong>Et aussi :</strong> les prix du marché relevés, les pertes contrôlées, les indicateurs commerciaux suivis, le vin au verre compté par QR code, et un contrôle caisse qui signale la bouteille sortie mais pas encaissée.</p>
         <div class="prix e" style="--i:5">75 € par mois<span>sans engagement.</span></div>
       </div>
       <div class="e" style="--i:2">
@@ -743,14 +768,15 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
         <p class="grand e" style="--i:1">Borne, vin au verre, ventes et marges, carte des vins rééditée : ZELO Cave fonctionne de bout en bout.</p>
         <p class="e" style="--i:2">Je l'ai éprouvé sur une copie de la cave de Maison Decoret, la maison pilote. Il démarre avec elle, début 2027.</p>
         <p class="e" style="--i:3"><strong>Le coût d'entrée, en entier.</strong> Pour cette cave : environ 2&nbsp;000 € de matériel (5&nbsp;600 puces, une borne) et 70 heures de pose. Une seule fois : à peu près le temps d'un inventaire à la main.</p>
-        <p class="e" style="--i:4"><strong>Selon le simulateur ZELO.</strong> Remboursé en 13 mois, abonnement compris, pour un bistrot de 2&nbsp;000 bouteilles, en 6 mois pour une table gastronomique de 5&nbsp;000.</p>
-        <p class="e" style="--i:5"><strong>En essai, la carte souvenir.</strong> Le client repart avec une carte, la scanne chez lui et retrouve les vins de son repas.</p>
+        <p class="e" style="--i:4"><strong>Selon le simulateur ZELO.</strong> Remboursé en 13 mois, abonnement compris, pour une cave de 2&nbsp;000 bouteilles ; en 6 mois pour une table gastronomique de 5&nbsp;000. Hypothèses du premier cas : deux heures de carte par semaine évitées, l'inventaire mensuel ramené de 2 heures à 30 minutes, la moitié des pertes évitées. Le gain vient surtout du temps rendu, pas de la taille de la cave.</p>
       </div>
-      <div class="e" style="--i:5"><div class="carte" style="transform:rotate(-5deg)">
+      <div class="e souvenir" style="--i:5"><div class="carte" style="transform:rotate(-5deg)">
         <b>Carte souvenir</b>
         <svg class="traits" data-n="14" data-h="56" data-pas="14" data-ep="4" style="--t0:2s;--pas-t:.05s"></svg>
         <span>Les vins de votre repas</span>
-      </div></div>
+      </div>
+        <p class="petit"><strong>En essai, la carte souvenir.</strong> Le client repart avec une carte, la scanne chez lui et retrouve les vins de son repas.</p>
+      </div>
     </div>
   </section>
 
@@ -761,11 +787,11 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
       <div class="suite">
         <div class="e" style="--i:1"><b>Un regard</b><p>Un jury qui connaît la salle, la cuisine et la cave, pour me dire où mon projet est fragile.</p></div>
         <div class="e" style="--i:2"><b>Des rencontres</b><p>Les restaurateurs et les sommeliers qui seront mes premiers clients.</p></div>
-        <div class="e" style="--i:3"><b>Une scène</b><p>ZELO est ma reconversion. Je veux en faire mon métier.</p></div>
+        <div class="e" style="--i:3"><b>Une scène</b><p>Pour y montrer le résultat mesuré de 44 jours de service.</p></div>
       </div>
       <div class="pied e" style="--i:5">
-        <p><strong>8 décembre</strong> : premier service au Grand Bain.<br><strong>Début 2027</strong> : réouverture de Maison Decoret, ZELO Cave démarre.<br><strong>21 au 25 janvier</strong> : Sirha Lyon.</p>
-        <p style="text-align:right;max-width:19em"><strong>Ce qui distingue ZELO.</strong> Pensé par un cuisinier, depuis le poste. Un outil, une tâche. Un prix public.</p>
+        <p><strong>Seul, avec des garde-fous.</strong> Les données sont hébergées en France et chaque client peut les exporter. 3&nbsp;921 contrôles automatiques veillent sur le code.</p>
+        <p style="text-align:right;max-width:19em"><strong>Ce qui distingue ZELO.</strong> Pensé par un cuisinier, depuis le poste. Un prix public.</p>
       </div>
     </div>
   </section>
