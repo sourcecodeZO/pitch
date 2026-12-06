@@ -456,6 +456,35 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
 @keyframes parait { to { opacity: 1; } }
 .fige #d2 .lesdeux { opacity: 1; animation: none !important; }
 @media (prefers-reduced-motion: reduce) { #d2 .lesdeux { opacity: 1 !important; animation: none !important; } }
+
+/* Version 4 */
+#d2 .lien2 { font-size: 21px; color: var(--second); margin-top: -8px; }
+#d2 .moitie { padding-top: 132px; }
+#d4 .corps p { font-size: 22px; }
+#d4 .corps { gap: 15px; }
+#d4 h2 { font-size: 54px; }
+#d5 .corps p:last-child { max-width: 40em; }
+#d8 .corps { gap: 13px; }
+#d8 .corps p { font-size: 20.5px; max-width: 33em; }
+#d8 .corps p.grand { font-size: 25px; }
+#d8 h2 { font-size: 52px; }
+#d8 .carte { width: 340px; height: 214px; }
+#d10 .colonnes .grand { font-size: 25px; }
+#d12 .suite { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 6px; }
+#d12 .suite div { border-left: 5px solid var(--blanc); padding-left: 20px; }
+#d12 .suite b { display: block; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 30px; margin-bottom: 8px; }
+#d12 .suite p { font-size: 21px; }
+#d12 .pied { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+#d12 .pied p { font-size: 22px; }
+#d12 .pied p:first-child { white-space: nowrap; }
+
+/* Version 5 */
+#d6 .chiffre { font-size: 150px; }
+#d6 .corps { gap: 18px; padding-top: 18px; padding-bottom: 24px; }
+#d6 .corps .grand { font-size: 27px; }
+#d6 blockquote { border-left: 5px solid var(--romarin); padding-left: 22px; max-width: 820px; }
+#d6 blockquote p { font-size: 22px; color: var(--texte); max-width: none; }
+#d6 blockquote footer { font-size: 18px; color: var(--second); margin-top: 8px; }
 </style>
 </head>
 <body>
@@ -475,10 +504,30 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
     <svg class="traits bande" data-n="88" data-h="80" data-pas="12" data-ep="3" style="--t0:1s;--pas-t:.022s"></svg>
   </section>
 
+  <section class="diapo" id="d10" aria-label="Qui parle">
+    <div class="tete"><img src="img/logo-light.svg" alt="ZELO"><span>Qui parle<br><strong>Samuel Ramos</strong><br><a href="https://www.zeloapp.fr">www.zeloapp.fr</a></span></div>
+    <div class="corps">
+      <h2 class="e" style="max-width:none">Quatorze mois, seul.</h2>
+      <div>
+        <svg class="traits" data-n="14" data-h="104" data-pas="78" data-ep="9" data-fort="1,7,14" style="--t0:1s;--pas-t:.1s"></svg>
+        <div class="reperes e" style="--i:9;width:1076px;margin-top:10px">
+          <span><b>Octobre 2025</b>L'idée, la maison ferme</span>
+          <span><b>Avril 2026</b>La première ligne de code</span>
+          <span style="text-align:right"><b>Décembre 2026</b>Deux produits en ligne</span>
+        </div>
+      </div>
+      <div class="colonnes">
+        <p class="grand e" style="--i:10">Je suis cuisinier. Demi-chef de partie à Maison Decoret, à Vichy : une étoile, Relais &amp; Châteaux. C'est la maison pilote de ZELO : ses chefs seront les premiers à s'en servir.</p>
+        <p class="e" style="--i:11">En octobre 2025, un incendie dans le bâtiment voisin ferme la maison. Pour la première fois depuis mes débuts, j'ai du temps. <strong>J'en fais un outil.</strong> ZELO est ma reconversion : je veux en faire mon métier.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="diapo" id="d2" aria-label="ZELO, deux produits">
     <div class="tete"><img src="img/logo-light.svg" alt="ZELO"><span>ZELO gère les stocks des restaurants, en deux produits.</span></div>
     <div class="moitie">
       <h2 class="e">ZELO Cuisine</h2>
+      <p class="lien2 e" style="--i:1">La preuve d'aujourd'hui.</p>
       <ul>
         <li style="--j:0"><span>Le stock de la cuisine, tenu depuis un téléphone</span></li>
         <li style="--j:1"><span>Toute la brigade, sans limite d'utilisateurs</span></li>
@@ -490,6 +539,7 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
     </div>
     <div class="moitie">
       <h2 class="e" style="--i:1">ZELO Cave</h2>
+      <p class="lien2 e" style="--i:2">La différence de demain.</p>
       <ul>
         <li style="--j:5"><span>Une puce sur chaque bouteille</span></li>
         <li style="--j:6"><span>Une borne devant la cave, sans compte</span></li>
@@ -518,7 +568,8 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
     <div class="deux">
       <div class="corps">
         <h2 class="e">Le stock se tient au poste.</h2>
-        <p class="e" style="--i:1"><strong>Deux touches.</strong> Chaque cuisinier corrige le stock depuis son téléphone, au moment où il sort le produit.</p>
+        <p class="e" style="--i:1"><strong>Deux touches.</strong> Chaque cuisinier corrige le stock au moment où il sort le produit de la réserve.</p>
+        <p class="e" style="--i:1"><strong>Un écran, pas forcément un téléphone.</strong> Celui de chacun, ou un support de saisie fixé à chaque poste : on saisit là où l'on prend le produit, au plus près du cuisinier.</p>
         <p class="e" style="--i:2"><strong>Une alerte.</strong> Sous le seuil, le produit passe au rouge et un e&#8209;mail part.</p>
         <p class="e" style="--i:3"><strong>Sans réseau.</strong> ZELO Cuisine fonctionne aussi en chambre froide.</p>
         <div class="prix e" style="--i:4">22 € par mois<span>pour l'établissement, toute la brigade comprise.</span></div>
@@ -609,8 +660,8 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
     </div>
   </section>
 
-  <section class="diapo" id="d5" aria-label="ZELO Cuisine, le résultat">
-    <div class="tete"><img src="img/logo-light.svg" alt="ZELO"><span>ZELO Cuisine, le résultat</span></div>
+  <section class="diapo" id="d5" aria-label="ZELO Cuisine, où j'en suis">
+    <div class="tete"><img src="img/logo-light.svg" alt="ZELO"><span>ZELO Cuisine, où j'en suis</span></div>
     <div class="corps">
       <div class="chiffre e">8<small>décembre 2026, premier service</small></div>
       <div>
@@ -618,7 +669,7 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
         <div class="reperes e" style="--i:6;width:1066px;margin-top:10px"><span><b>8 décembre</b>Le Grand Bain, Vichy</span><span style="text-align:right"><b>21 janvier</b>Sirha Lyon</span></div>
       </div>
       <p class="grand e" style="--i:7">En attendant sa réouverture, Maison Decoret ouvre à Vichy un restaurant éphémère : Le Grand Bain. À partir du 8 décembre, ZELO Cuisine nous y accompagne chaque jour.</p>
-      <p class="e" style="--i:8">44 jours avant le Sirha. J'y chronomètre l'inventaire, avant et après :<br><strong>le résultat sera sur scène.</strong></p>
+      <p class="e" style="--i:8">Avant ZELO, à Maison Decoret : une heure d'inventaire par personne et par semaine. Au Grand Bain, je chronomètre le même inventaire avec ZELO, pendant 44 jours :<br><strong>le résultat sera sur scène.</strong></p>
     </div>
   </section>
 
@@ -628,7 +679,10 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
     <div class="corps">
       <div class="chiffre e">2&nbsp;498<small>références</small></div>
       <p class="grand e" style="--i:1">La cave de Maison Decoret, à elle seule : près de 5&nbsp;600 bouteilles.</p>
-      <p class="e" style="--i:2">Selon les gérants de Maison Decoret, son inventaire prend <strong>une semaine à plusieurs</strong>, et plusieurs semaines à une personne seule. Entre deux inventaires, la carte des vins propose des bouteilles qui ne sont plus là.</p>
+      <blockquote class="e" style="--i:2">
+        <p>« L'inventaire de notre cave, c'est <strong>une semaine de travail à plusieurs.</strong> Samuel, qui connaît nos services de l'intérieur, a construit dans notre maison l'outil que nous attendions. Son outil part de nos gestes, pas d'un bureau. Nous rouvrirons avec. »</p>
+        <footer><strong>Alexis Decoret</strong>, Un des Meilleurs Ouvriers de France de la 28<sup>e</sup> session (2026)</footer>
+      </blockquote>
     </div>
   </section>
 
@@ -637,9 +691,9 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
     <div class="deux">
       <div class="corps">
         <h2 class="e">Une puce par bouteille.</h2>
-        <p class="e" style="--i:1"><strong>La puce.</strong> Collée sur chaque bouteille, à partir de 0,20 €.</p>
+        <p class="e" style="--i:1"><strong>La puce.</strong> Collée sur chaque bouteille, imperméable, à partir de 0,20 €.</p>
         <p class="e" style="--i:2"><strong>La borne.</strong> On y passe la bouteille en sortant de la cave. Ni compte, ni mot de passe : le stock est juste.</p>
-        <p class="e" style="--i:3"><strong>La carte.</strong> À la fin du service, la carte des vins se réédite seule, sans les bouteilles vendues.</p>
+        <p class="e" style="--i:3"><strong>La carte.</strong> À la fin du service, la carte des vins se réédite seule, dans la mise en page de la carte que la maison remet à ses clients, sans les bouteilles vendues.</p>
         <p class="petit e" style="--i:4"><strong>Et aussi :</strong> les prix du marché relevés, les pertes contrôlées, les indicateurs commerciaux suivis, le vin au verre compté par QR code.</p>
         <div class="prix e" style="--i:5">75 € par mois<span>sans engagement.</span></div>
       </div>
@@ -681,61 +735,37 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
     </div>
   </section>
 
-  <section class="diapo" id="d8" aria-label="ZELO Cave, le résultat">
-    <div class="tete"><img src="img/logo-light.svg" alt="ZELO"><span>ZELO Cave, le résultat</span></div>
+  <section class="diapo" id="d8" aria-label="ZELO Cave, où j'en suis">
+    <div class="tete"><img src="img/logo-light.svg" alt="ZELO"><span>ZELO Cave, où j'en suis</span></div>
     <div class="deux">
       <div class="corps">
         <h2 class="e">Prêt pour la réouverture.</h2>
         <p class="grand e" style="--i:1">Borne, vin au verre, ventes et marges, carte des vins rééditée : ZELO Cave fonctionne de bout en bout.</p>
-        <p class="e" style="--i:2">Je l'ai éprouvé sur une copie de la cave de Maison Decoret. Il démarre avec la maison, début 2027.</p>
-        <p class="e" style="--i:3">Avant ce jour, il reste un geste : <strong>poser une puce sur chaque bouteille.</strong> Ensuite, la carte des vins suit la cave, service après service.</p>
+        <p class="e" style="--i:2">Je l'ai éprouvé sur une copie de la cave de Maison Decoret, la maison pilote. Il démarre avec elle, début 2027.</p>
+        <p class="e" style="--i:3"><strong>Le coût d'entrée, en entier.</strong> Pour cette cave : environ 2&nbsp;000 € de matériel (5&nbsp;600 puces, une borne) et 70 heures de pose. Une seule fois : à peu près le temps d'un inventaire à la main.</p>
+        <p class="e" style="--i:4"><strong>Selon le simulateur ZELO.</strong> Remboursé en 13 mois, abonnement compris, pour un bistrot de 2&nbsp;000 bouteilles, en 6 mois pour une table gastronomique de 5&nbsp;000.</p>
+        <p class="e" style="--i:5"><strong>En essai, la carte souvenir.</strong> Le client repart avec une carte, la scanne chez lui et retrouve les vins de son repas.</p>
       </div>
-      <div class="cartevins e" style="--i:3" role="img" aria-label="Une carte des vins : la bouteille vendue se raye, puis disparaît de la carte">
-        <h3>Carte des vins</h3><small>Rouges d'Auvergne et du Roannais</small>
-        <ul>
-          <li>Saint-Pourçain <span>2018</span></li>
-          <li class="vendu">Côtes d'Auvergne <span>2022</span></li>
-          <li>Côte Roannaise <span>2021</span></li>
-          <li>Saint-Pourçain <span>2016</span></li>
-        </ul>
-        <footer>Rééditée à la fin du service</footer>
-      </div>
-    </div>
-  </section>
-
-  <section class="diapo" id="d9" aria-label="ZELO Cave, la carte souvenir">
-    <div class="tete"><img src="img/logo-light.svg" alt="ZELO"><span>ZELO Cave, la carte souvenir</span></div>
-    <div class="deux">
-      <div class="corps">
-        <h2 class="e">Le client repart avec la cave.</h2>
-        <p class="grand e" style="--i:1">En essai, la carte souvenir. Le client repart avec une carte. Il la scanne chez lui et retrouve les vins de son repas.</p>
-        <p class="e" style="--i:2"><strong>Un souvenir.</strong> Il emporte un peu de la cave de la maison, comme les grandes tables le font déjà avec leur menu.</p>
-        <p class="e" style="--i:3"><strong>Personnelle.</strong> Chaque carte renvoie aux vins que ce client a bus.</p>
-        <p class="e" style="--i:4"><strong>Utile à la maison.</strong> La page invite à laisser un avis sur l'accompagnement du vin : un retour que les restaurants reçoivent rarement.</p>
-      </div>
-      <div class="e" style="--i:3"><div class="carte" style="transform:rotate(-5deg)">
+      <div class="e" style="--i:5"><div class="carte" style="transform:rotate(-5deg)">
         <b>Carte souvenir</b>
-        <svg class="traits" data-n="14" data-h="56" data-pas="14" data-ep="4" style="--t0:1.6s;--pas-t:.05s"></svg>
+        <svg class="traits" data-n="14" data-h="56" data-pas="14" data-ep="4" style="--t0:2s;--pas-t:.05s"></svg>
         <span>Les vins de votre repas</span>
       </div></div>
     </div>
   </section>
 
-  <section class="diapo" id="d10" aria-label="Qui parle">
-    <div class="tete"><img src="img/logo-light.svg" alt="ZELO"><span>Qui parle<br><strong>Samuel Ramos</strong><br><a href="https://www.zeloapp.fr">www.zeloapp.fr</a></span></div>
+  <section class="diapo verte" id="d12" aria-label="Ce que je viens chercher">
+    <div class="tete"><img src="img/logo-light.svg" alt="ZELO"><span>La suite</span></div>
     <div class="corps">
-      <h2 class="e" style="max-width:none">Quatorze mois, seul.</h2>
-      <div>
-        <svg class="traits" data-n="14" data-h="104" data-pas="78" data-ep="9" data-fort="1,7,14" style="--t0:1s;--pas-t:.1s"></svg>
-        <div class="reperes e" style="--i:9;width:1076px;margin-top:10px">
-          <span><b>Octobre 2025</b>L'idée, la maison ferme</span>
-          <span><b>Avril 2026</b>La première ligne de code</span>
-          <span style="text-align:right"><b>Décembre 2026</b>Deux produits en ligne</span>
-        </div>
+      <h2 class="e" style="max-width:none">Ce que je viens chercher.</h2>
+      <div class="suite">
+        <div class="e" style="--i:1"><b>Un regard</b><p>Un jury qui connaît la salle, la cuisine et la cave, pour me dire où mon projet est fragile.</p></div>
+        <div class="e" style="--i:2"><b>Des rencontres</b><p>Les restaurateurs et les sommeliers qui seront mes premiers clients.</p></div>
+        <div class="e" style="--i:3"><b>Une scène</b><p>ZELO est ma reconversion. Je veux en faire mon métier.</p></div>
       </div>
-      <div class="colonnes">
-        <p class="grand e" style="--i:10">Je suis cuisinier. Demi-chef de partie à Maison Decoret, à Vichy : une étoile, Relais &amp; Châteaux.</p>
-        <p class="e" style="--i:11">En octobre 2025, un incendie dans le bâtiment voisin ferme la maison. Pour la première fois depuis mes débuts, j'ai du temps. <strong>J'en fais un outil.</strong> ZELO est ma reconversion : je veux en faire mon métier.</p>
+      <div class="pied e" style="--i:5">
+        <p><strong>8 décembre</strong> : premier service au Grand Bain.<br><strong>Début 2027</strong> : réouverture de Maison Decoret, ZELO Cave démarre.<br><strong>21 au 25 janvier</strong> : Sirha Lyon.</p>
+        <p style="text-align:right;max-width:19em"><strong>Ce qui distingue ZELO.</strong> Pensé par un cuisinier, depuis le poste. Un outil, une tâche. Un prix public.</p>
       </div>
     </div>
   </section>
