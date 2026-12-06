@@ -509,6 +509,16 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
 #d5 .corps p:last-child { font-size: 22px; }
 #d8 h2 { font-size: 46px; }
 #d12 .pied p:first-child { max-width: 30em !important; }
+
+/* Version 8 */
+#d1 .lien { top: 56px; gap: 22px; text-align: left; background: var(--romarin); padding: 18px 18px 18px 26px; border-radius: 6px; text-decoration: none; color: var(--blanc); }
+#d1 .lien-texte { display: flex; flex-direction: column; gap: 4px; }
+#d1 .lien-texte b { font-size: 19px; font-weight: 600; }
+#d1 .lien-texte strong { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 32px; letter-spacing: -.02em; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+#d1 .lien-texte i { font-style: normal; font-size: 16px; color: #dfe6e1; margin-top: 6px; }
+#d1 .lien-qr { background: var(--blanc); padding: 10px; border-radius: 4px; display: block; }
+#d1 .lien-qr img { width: 108px; height: 108px; display: block; }
+#d1 .logo { margin-top: 12px; }
 </style>
 </head>
 <body>
@@ -516,10 +526,10 @@ a { color: inherit; text-decoration-color: var(--vert-texte); text-underline-off
 
   <section class="diapo" id="d1" aria-label="Couverture">
     <img class="logo e" src="img/logo-light.svg" alt="ZELO">
-    <div class="lien e" style="--i:4">
-      <p class="petit">La version animée<br><a href="https://pitch.zeloapp.fr">pitch.zeloapp.fr</a></p>
-      <img src="img/qr.svg" alt="QR code vers pitch.zeloapp.fr">
-    </div>
+    <a class="lien e" style="--i:4" href="https://pitch.zeloapp.fr">
+      <span class="lien-texte"><b>Voir la version animée</b><strong>pitch.zeloapp.fr</strong><i>Cliquez, ou scannez le code</i></span>
+      <span class="lien-qr"><img src="img/qr-sombre.svg" alt="QR code vers pitch.zeloapp.fr"></span>
+    </a>
     <h1 class="e" style="--i:1">Le stock.<br>Vite. Bien.</h1>
     <div class="qui e" style="--i:2">
       <img src="img/portrait.jpg" alt="Samuel Ramos en tenue de cuisinier">
